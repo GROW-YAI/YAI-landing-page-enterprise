@@ -1,8 +1,7 @@
-import React from "react";
 
 const AboutInnovator = () => {
   return (
-    <div id="ceo" className="min-h-screen bg-gradient-to-br from-#2E7D32-40 via-#2E7D32-40 to-#2E7D32-50">
+    <div id="ceo" className="min-h-screen bg-linear-to-br from-#2E7D32-40 via-#2E7D32-40 to-#2E7D32-50">
       <div className="container mx-auto px-4 py-16">
         <div className="flex flex-col lg:flex-row items-center gap-30">
 
@@ -24,21 +23,21 @@ const AboutInnovator = () => {
             <div className="space-y-4">
               <p className="text-lg leading-relaxed text-gray-700">
                 Ketiwa Enterprise was founded by Felicia Serwaa, a determined entrepreneur
-                and a single mother with a disability. 
-                With a deep passion for self-reliance and empowerment, she established the 
-                business to prove that limitations do not define one's potential.
+                and a single mother with a disability.
+                With a deep passion for self-reliance and empowerment, she established the
+                business to prove that limitations do not define ones potential.
               </p>
               <p className="text-lg leading-relaxed text-gray-700">
-                Felicia's vision goes beyond just producing natural spices and herbal remedies. 
-                She is committed to creating employment opportunities for single mothers with 
-                disabilities, helping them gain financial independence and dignity. By working 
-                with local farmers, she also ensures that raw materials such as Prekese, Turkey 
-                Berries, and Ginger are not wasted but transformed into high-quality, affordable 
+                Felicias vision goes beyond just producing natural spices and herbal remedies.
+                She is committed to creating employment opportunities for single mothers with
+                disabilities, helping them gain financial independence and dignity. By working
+                with local farmers, she also ensures that raw materials such as Prekese, Turkey
+                Berries, and Ginger are not wasted but transformed into high-quality, affordable
                 products that benefit both consumers and producers.
               </p>
               <p className="text-lg leading-relaxed text-gray-700">
-                With a goal to employ 50 persons with disabilities, especially youth and single 
-                mothers, Felicia continues to break barriers and pave the way for a more inclusive 
+                With a goal to employ 50 persons with disabilities, especially youth and single
+                mothers, Felicia continues to break barriers and pave the way for a more inclusive
                 and self-sufficient community.
               </p>
             </div>
@@ -61,6 +60,6 @@ const AboutInnovator = () => {
       </div>
       </div>
   );
-  
+
 }
 export default AboutInnovator;

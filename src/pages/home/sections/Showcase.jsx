@@ -1,4 +1,3 @@
-import React from "react";
 import { ShoppingCart } from 'lucide-react';
 
 const ProductShowcase = () => {
@@ -47,10 +46,10 @@ const ProductShowcase = () => {
         <h2 id="products-heading" className="text-4xl font-bold text-center text-[#2E7D32] mb-12">
           Shop Our Products
         </h2>
-        
+
         <div className="grid md:grid-cols-3 gap-8">
           {products.map((product, index) => (
-            <div 
+            <div
               key={index}
               className="group relative bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2"
             >
@@ -68,13 +67,13 @@ const ProductShowcase = () => {
                   </p>
                 </div>
               </div>
-              
+
               {/* Content */}
               <div className="p-6">
                 <h3 className="text-xl font-semibold text-gray-800 mb-4">
                   {product.title}
                 </h3>
-                <a 
+                <a
                   href={product.link}
                   className="w-full bg-[#2E7D32] text-white py-3 px-6 rounded-lg flex items-center justify-center space-x-2 hover:bg-[#1B5E20] transition-all duration-300 transform hover:scale-105"
                   aria-label={`Shop now for ${product.title}`}
