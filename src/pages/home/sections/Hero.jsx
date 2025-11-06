@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 const Hero = () => {
   const [isFirstText, setIsFirstText] = useState(true);
@@ -22,7 +22,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section id="home" className="relative min-h-[100svh] flex items-center justify-center">
+    <section id="home" className="relative min-h-svh flex items-center justify-center">
       {/* Background Image with Gradient Overlay */}
       <div className="absolute inset-0">
         <img
@@ -30,7 +30,7 @@ const Hero = () => {
           alt="Spices Background"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50"></div>
+        <div className="absolute inset-0 bg-linear-to-r from-black/70 to-black/50"></div>
       </div>
 
       {/* Content */}

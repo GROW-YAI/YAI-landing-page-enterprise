@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import emailjs from '@emailjs/browser';
 import toast, { Toaster } from 'react-hot-toast';
 import { Loader2 } from 'lucide-react';
@@ -14,10 +14,10 @@ const ContactForm = () => {
 
     try {
       const result = await emailjs.sendForm(
-        'service_y4rg9z8', 
-        'template_1p1lir3', 
+        'service_y4rg9z8',
+        'template_1p1lir3',
         form.current,
-        'nqLGj1xplcfsyXKs-' 
+        'nqLGj1xplcfsyXKs-'
       );
 
       if (result.text === 'OK') {

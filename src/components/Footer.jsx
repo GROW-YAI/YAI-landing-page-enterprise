@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { Facebook, Instagram, MapPin, Phone, Mail } from 'lucide-react';
 
 const Footer = () => {
@@ -34,7 +34,7 @@ const Footer = () => {
                 src="/images/ketiwa logo 1z.png"
                 alt="Ketiwa Enterprise Logo"
                 className="h-20 w-auto transition-transform duration-300 group-hover:scale-105"
-              />                 
+              />
               {/* <h4 className="text-lg sm:text-xl font-semibold text-white/90">
                   Ketiwa Enterprise
                 </h4> */}
@@ -80,11 +80,11 @@ const Footer = () => {
               </h4>
               <ul className="space-y-3 sm:space-y-4">
                 <li className="flex items-center space-x-3 text-white/80 group">
-                  <MapPin className="w-5 h-5 flex-shrink-0 group-hover:text-white/100 transition-colors" />
+                  <MapPin className="w-5 h-5 shrink-0 group-hover:text-white transition-colors" />
                   <span className="group-hover:text-white transition-colors text-sm sm:text-base">Goaso - Ahafo Region, Municipal Assembly Area</span>
                 </li>
                 <li className="flex items-center space-x-3 text-white/80 group">
-                  <Phone className="w-5 h-5 flex-shrink-0 group-hover:text-white/100 transition-colors" />
+                  <Phone className="w-5 h-5 shrink-0 group-hover:text-white transition-colors" />
                   <a
                     href="tel:+233242624925"
                     className="group-hover:text-white transition-colors text-sm sm:text-base"
@@ -94,7 +94,7 @@ const Footer = () => {
                 </li>
 
                 <li className="flex items-center space-x-3 text-white/80 group">
-                  <Mail className="w-5 h-5 flex-shrink-0 group-hover:text-white/100 transition-colors" />
+                  <Mail className="w-5 h-5 shrink-0 group-hover:text-white transition-colors" />
                   <a
                     href="mailto:ketiwaenterprise@gmail.com"
                     className="group-hover:text-white transition-colors text-sm sm:text-base break-all"
